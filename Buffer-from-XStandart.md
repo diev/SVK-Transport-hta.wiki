@@ -1,0 +1,1 @@
+Документация доступна на сайте http://www.xstandard.com/en/documentation/xbuffer/
